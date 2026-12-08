@@ -77,3 +77,17 @@ services:
   projects:
   - name: Proceedings VINCI 2021
     url: https://dl.acm.org/doi/proceedings/10.1145/3481549
+- title: Seminar Participant
+  institution: Schloss Dagstuhl
+  since: 2026
+  until: 2026
+  projects:
+  - name: "2026 · Dagstuhl Seminar 26492 · Supporting Software Engineers in Lifelong Learning"
+    url: https://www.dagstuhl.de/26492
+- title: Workshop Participant
+  institution: Aarhus University
+  since: 2023
+  until: 2023
+  projects:
+  - name: "VCG '23 · 2nd International Workshop on Visualization and Visual Computing"
+    url: https://vis-au.github.io/workshops/static/program2023.pdf
