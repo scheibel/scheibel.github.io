@@ -14,20 +14,6 @@ services:
   projects:
   - International EuroVis Workshop on Visual Analytics (EuroVA)
 - title: Reviewer
-  institution: IEEE Computer Society / VGTC
-  projects:
-  - Transactions for Visualization and Computer Graphics (TVCG)
-  - Visualization Conference (VIS)
-  - Pacific Visualization Symposium (PacificVis)
-  since: 2021
-  logo: logos/ieee_cs_logo.jpeg
-- title: Program Committee
-  institution: IEEE International Conference on Mining Software Repositories (MSR)
-  role: Technical Program
-  since: 2023
-  until: 2024
-  logo: logos/msr_logo.png
-- title: Reviewer
   institution: EG
   since: 2023
   logo: logos/eg_logo.png
@@ -36,6 +22,37 @@ services:
   - European Conference on Visualization (EuroVis)
   - International EuroVis Workshop on Visual Analytics (EuroVA)
   - Computer Graphics Forum (CGF)
+- title: Program Committee, Reviewer
+  institution: International Symposium on Visual Information Communication and Interaction
+  since: 2022
+  logo: logos/vinci_logo.png
+  projects:
+  - VINCI
+- title: Reviewer
+  institution: IEEE Computer Society / VGTC
+  projects:
+  - Transactions for Visualization and Computer Graphics (TVCG)
+  - Visualization Conference (VIS)
+  - Pacific Visualization Symposium (PacificVis)
+  since: 2021
+  logo: logos/ieee_cs_logo.jpeg
+- title: Reviewer
+  institution: Elsevier
+  projects:
+  - Information Sciences (INS)
+  - Computers & Graphics (CAG)
+  - Knowledge-based Systems (KNOSYS)
+  - Computer Languages (COLA)
+  since: 2021
+  logo: logos/elsevier_logo.png
+- title: Seminar Participant
+  institution: Schloss Dagstuhl
+  since: 2026
+  until: 2026
+  logo: logos/dagstuhl_logo.png
+  projects:
+  - name: "2026 · Dagstuhl Seminar 26492 · Supporting Software Engineers in Lifelong Learning"
+    url: https://www.dagstuhl.de/26492
 - title: Reviewer
   institution: PeerJ Computer Science
   since: 2025
@@ -46,12 +63,19 @@ services:
   since: 2025
   until: 2025
   logo: logos/bmc_bioinformatics_logo.jpg
-- title: Program Committee, Reviewer
-  institution: International Symposium on Visual Information Communication and Interaction
-  since: 2022
-  logo: logos/vinci_logo.png
+- title: Program Committee
+  institution: IEEE International Conference on Mining Software Repositories (MSR)
+  role: Technical Program
+  since: 2023
+  until: 2024
+  logo: logos/msr_logo.png
+- title: Workshop Participant
+  institution: Aarhus University
+  since: 2023
+  until: 2023
   projects:
-  - VINCI
+  - name: "VCG '23 · 2nd International Workshop on Visualization and Visual Computing"
+    url: https://vis-au.github.io/workshops/static/program2023.pdf
 - title: Program Committee, Reviewer
   institution: IEEE Working Conference on Software Visualization
   since: 2022
@@ -59,15 +83,6 @@ services:
   logo: logos/vissoft_logo.png
   projects:
   - VISSOFT
-- title: Reviewer
-  institution: Elsevier
-  projects:
-  - Information Sciences (INS)
-  - Computers & Graphics (CAG)
-  - Knowledge-based Systems (KNOSYS)
-  - Computer Languages (COLA)
-  since: 2021
-  logo: logos/elsevier_logo.png
 - title: Organization Committee
   institution: 'International Symposium on Visual Information Communication and Interaction: VINCI 2021'
   role: Publication Chair
@@ -77,17 +92,3 @@ services:
   projects:
   - name: Proceedings VINCI 2021
     url: https://dl.acm.org/doi/proceedings/10.1145/3481549
-- title: Seminar Participant
-  institution: Schloss Dagstuhl
-  since: 2026
-  until: 2026
-  projects:
-  - name: "2026 · Dagstuhl Seminar 26492 · Supporting Software Engineers in Lifelong Learning"
-    url: https://www.dagstuhl.de/26492
-- title: Workshop Participant
-  institution: Aarhus University
-  since: 2023
-  until: 2023
-  projects:
-  - name: "VCG '23 · 2nd International Workshop on Visualization and Visual Computing"
-    url: https://vis-au.github.io/workshops/static/program2023.pdf
