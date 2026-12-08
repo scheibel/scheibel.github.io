@@ -4,7 +4,7 @@ const fs = require('fs');
 const path = require('path');
 const { globSync } = require('glob');
 const webpack = require('webpack');
-const PugPlugin = require('pug-plugin');
+const HtmlBundlerPlugin = require('html-bundler-webpack-plugin');
 const CompressionPlugin = require('compression-webpack-plugin');
 const CssMinimizerPlugin = require('css-minimizer-webpack-plugin');
 // const FontminPlugin = require('fontmin-webpack');
@@ -248,7 +248,13 @@ module.exports = function (env, argv) {
         },
         entry: entries,
         plugins: [
-            new PugPlugin(),
+            new HtmlBundlerPlugin({
+                test: /\.pug$/,
+                preprocessor: 'pug',
+                preprocessorOptions: { basedir: __dirname },
+                data,
+                minify: false,
+            }),
             {
                 apply(compiler) {
                     compiler.hooks.thisCompilation.tap('BibliographyDownloadPlugin', (compilation) => {
@@ -290,13 +296,6 @@ module.exports = function (env, argv) {
         },
         module: {
             rules: [
-                {
-                    test: /\.pug$/,
-                    use: {
-                        loader: PugPlugin.loader,
-                        options: { data: data, basedir: __dirname }
-                    }
-                },
                 {
                     test: /\.css$/,
                     use: [
