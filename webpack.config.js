@@ -2,7 +2,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const glob = require('glob');
+const { globSync } = require('glob');
 const webpack = require('webpack');
 const PugPlugin = require('pug-plugin');
 const CompressionPlugin = require('compression-webpack-plugin');
@@ -192,17 +192,20 @@ module.exports = function (env, argv) {
 
     entries["vcard.vcf"] = path.join(__dirname, 'content/', "vcard.vcf");
 
-    const pugFiles = glob.sync(path.join(__dirname, 'content/', '*.pug'));
+    const contentFiles = (pattern) => globSync(pattern, { cwd: path.join(__dirname, 'content'), absolute: true })
+        .sort((a, b) => a.localeCompare(b, 'en'));
+
+    const pugFiles = contentFiles('*.pug');
     pugFiles.forEach(addPugFilesToEntries);
 
-    const publicationsPugFiles = glob.sync(path.join(__dirname, 'content/publications/', '**/*.pug'));
+    const publicationsPugFiles = contentFiles('publications/**/*.pug');
     publicationsPugFiles.forEach(addPugFilesToEntries);
 
-    const newsPugFiles = glob.sync(path.join(__dirname, 'content/news/', '**/*.pug'));
+    const newsPugFiles = contentFiles('news/**/*.pug');
     newsPugFiles.forEach(addPugFilesToEntries);
 
-    const bibFiles = glob.sync(path.join(__dirname, 'content/publications/', '**/*.bib'));
-    const newsFiles = glob.sync(path.join(__dirname, 'content/news/', '**/*.json'));
+    const bibFiles = contentFiles('publications/**/*.bib');
+    const newsFiles = contentFiles('news/**/*.json');
 
     bibFiles.forEach(addBibFilesToEntries);
 
@@ -306,7 +309,6 @@ module.exports = function (env, argv) {
                     use: [
                         { loader: 'css-loader', options: { import: false } },
                         { loader: 'sass-loader' },
-                        { loader: 'css-import-loader' },
                     ]
                 },
                 {

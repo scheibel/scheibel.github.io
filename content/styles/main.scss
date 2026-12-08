@@ -59,9 +59,9 @@ $aspect-ratios: ("1x1": 100%,
 
 // Font Awesome
 
-$fa-font-path: 'thirdparty/fontawesome-free-6.6.0-web/webfonts';
-@import "thirdparty/fontawesome-free-6.6.0-web/scss/fontawesome.scss";
-@import "thirdparty/fontawesome-free-6.6.0-web/scss/brands.scss";
+$fa-font-path: '../../thirdparty/fontawesome-free-6.6.0-web/webfonts';
+@import "../../thirdparty/fontawesome-free-6.6.0-web/scss/fontawesome.scss";
+@import "../../thirdparty/fontawesome-free-6.6.0-web/scss/brands.scss";
 
 // $used-icons: (
 //   github: $fa-var-github,
