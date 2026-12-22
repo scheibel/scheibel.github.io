@@ -3602,6 +3602,38 @@ publications:
 
 
 
+- key: 2027-dr-service
+  bibtex: hbsd2027-dr-service.bib
+  title: Providing Dimensionality Reduction as a Service for Visual Analytics
+  date: '2027-02-26'
+  authors:
+    - Lukas Heidisch
+    - Tim Barz-Cech
+    - Willy Scheibel
+    - Jürgen Döllner
+  published:
+    - venue: 22nd International Conference on Computer Graphics, Interaction and Visualization Theory and Applications
+      short: GRIVAPP '27
+      publisher: SciTePress
+  articletype: Conference Paper
+  pending: true
+  caption: >-
+    We present a dimensionality reduction service for visual analytics applications and
+    research on high-dimensional data. Developers often repeat integration work because
+    implementations span projects with different interfaces, data conventions, and
+    dependencies. We derive requirements from usage scenarios for a learner, a
+    visualization practitioner, and a researcher. Through a common interface, client
+    applications can reuse stored datasets for dimensionality reduction and quality
+    assessment. The scenarios illustrate parameter exploration in Python, browser-based
+    glyph visualization, and scripted comparisons of projections. Across three techniques
+    and two sizes of the MNIST handwritten-digit dataset, the largest increase in median
+    runtime for service-based execution over standalone execution was 3.89 seconds. The
+    service provides a reusable computational backend that could also support artificial
+    intelligence agents in future work.
+  thumbnail: publications/2027-grivapp-dr-service.png
+
+
+
 - key: wpsd2027-probing-surveillance-semantics
   bibtex: wpsd2027-probing-surveillance-semantics.bib
   title: >-
