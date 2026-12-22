@@ -3615,7 +3615,7 @@ publications:
     - venue: 22nd International Conference on Computer Graphics, Interaction and Visualization Theory and Applications
       short: GRIVAPP '27
       publisher: SciTePress
-  articletype: Conference Paper
+  articletype: Short Paper
   pending: true
   caption: >-
     We present a dimensionality reduction service for visual analytics applications and
