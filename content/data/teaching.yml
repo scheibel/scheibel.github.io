@@ -1,14 +1,20 @@
 heading: Teaching
 short: Teaching
 terms:
+- term: '2027 : Summer Term'
+  courses:
+    - course: Computer Graphics II
+      type: Lecture (B.Sc.)
+      role: Co-Lecturer
+    - course: 3D Rendering and Computational Art
+      type: Project Seminar (B.Sc.)
+      role: Tutor
+  upcoming: true
 - term: '2026/27 : Winter Term'
   courses:
     - course: Computer Graphics I
       type: Lecture (B.Sc.)
       role: Co-Lecturer
-    - course: Interactive 3D Rendering and Computational Art
-      type: Project Seminar (M.Sc.)
-      role: Tutor
   upcoming: false
 - term: '2026 : Summer Term'
   courses:
