@@ -19,7 +19,7 @@
         "css-minimizer-webpack-plugin": "^8.0.0",
         "fira": "^1.0.0",
         "font-awesome": "^4.7.0",
-        "glob": "^15.0.2",
+        "glob": "^15.0.14",
         "html-bundler-webpack-plugin": "^4.24.1",
         "pug": "^3.0.4",
         "sass": "1.108.2",
